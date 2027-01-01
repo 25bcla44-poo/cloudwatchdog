@@ -8,7 +8,7 @@ from boto3.dynamodb.conditions import Key
 
 table = boto3.resource("dynamodb").Table("cw-check-results")
 sns = boto3.client("sns")
-TOPIC_ARN = "arn:aws:sns:ap-south-1:525997793084:cw-alerts"
+TOPIC_ARN = "arn:aws:sns:ap-south-1:YOUR_ACCOUNT_ID:cw-alerts"
 
 def lambda_handler(event, context):
     if "Records" in event:                # messages from the queue
