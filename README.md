@@ -4,6 +4,11 @@ A serverless uptime monitoring, incident management and self-healing platform on
 
 It checks websites every 5 minutes, sends an email when one goes down, records each incident, and can restart a stopped web service on my EC2 test server.
 
+## Dashboard
+
+![CloudWatchdog dashboard](dashboard.png)
+
+
 ## Architecture
 
 ```mermaid
